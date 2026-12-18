@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <title>2027 — Make it real</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Twenty Twenty-Seven home">
+          <span class="brand-mark">27</span><span class="brand-name">YEAR<br />IN MOTION</span>
+        </a>
+        <div class="side-label">YOUR SPACE</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-view="overview"><span class="nav-icon">◫</span>Overview</button>
+          <button class="nav-link" data-view="vision"><span class="nav-icon">✳</span>Vision board</button>
+          <button class="nav-link" data-view="planner"><span class="nav-icon">▦</span>Planner</button>
+          <button class="nav-link" data-view="reports"><span class="nav-icon">↗</span>Progress report</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="side-label">YOUR THEME</div>
+          <div class="theme-card">
+            <div class="theme-orb"></div>
+            <div><strong>Build a life<br />you love.</strong><span>One day at a time.</span></div>
+          </div>
+          <div class="sidebar-year"><span class="live-dot"></span>YOUR 2027, YOUR WAY</div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumb"><span>PERSONAL SPACE</span><span class="crumb-slash">/</span><strong id="crumb-current">OVERVIEW</strong></div>
+          <div class="topbar-right">
+            <span class="today-label" id="today-label"></span>
+            <button class="avatar" id="profile-button" aria-label="Edit your name">V</button>
+          </div>
+        </header>
+
+        <section class="view active" id="view-overview">
+          <div class="hero">
+            <div class="hero-copy">
+              <div class="eyebrow"><span class="live-dot"></span> A FRESH PAGE · 2027</div>
+              <h1>Make this year<br /> <span>look like you.</span></h1>
+              <p>A little progress, repeated often, becomes something extraordinary.</p>
+              <button class="button button-light" data-go="planner">Plan your next move <span>↗</span></button>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="orbit-core"><span>’27</span><i>YOUR YEAR</i></div>
+              <span class="star star-a">✳</span><span class="star star-b">✳</span>
+              <span class="orbit-caption">DREAM IT<br />THEN DO IT</span>
+            </div>
+            <div class="hero-index">001 <span>—</span> 365</div>
+          </div>
+
+          <div class="section-heading">
+            <div><div class="eyebrow muted-eyebrow">THE BIG PICTURE</div><h2>Your year, in focus.</h2></div>
+            <button class="text-button" data-go="vision">See your vision <span>↗</span></button>
+          </div>
+          <div class="goal-grid">
+            <article class="goal-card goal-career"><div class="card-top"><span class="goal-icon">⌘</span><span class="card-number">01 / CAREER</span></div><h3>Step into<br />cybersecurity.</h3><p>Work toward a SOC analyst role, one skill and application at a time.</p><div class="goal-footer"><span>CYBER CAREER</span><span class="goal-arrow">↗</span></div></article>
+            <article class="goal-card goal-journey"><div class="card-top"><span class="goal-icon">↗</span><span class="card-number">02 / ADVENTURE</span></div><h3>One new place.<br />Every month.</h3><p>Choose your own destination. Make room for the unexpected.</p><div class="goal-footer"><span>12 PLACES TO DISCOVER</span><span class="goal-arrow">↗</span></div></article>
+            <article class="goal-card goal-ride"><div class="card-top"><span class="goal-icon">◒</span><span class="card-number">03 / THE RIDE</span></div><h3>Royal Enfield<br />Scram.</h3><p>Turn the ride you’ve been dreaming of into a real milestone.</p><div class="goal-footer"><span>YOUR NEXT BIG THING</span><span class="goal-arrow">↗</span></div></article>
+          </div>
+
+          <div class="dashboard-lower">
+            <section class="panel today-panel">
+              <div class="panel-heading"><div><div class="eyebrow muted-eyebrow">SHOW UP FOR YOURSELF</div><h2>Today’s focus</h2></div><button class="icon-button" data-go="planner" aria-label="Open planner">↗</button></div>
+              <div class="today-progress"><span id="today-count">0 of 0 complete</span><span id="today-percent">0%</span></div>
+              <div class="progress-track"><div id="today-progress-bar"></div></div>
+              <div class="task-list compact-list" id="today-task-list"></div>
+              <button class="add-inline" id="quick-add">＋ Add a task</button>
+            </section>
+            <section class="panel money-panel">
+              <div class="panel-heading"><div><div class="eyebrow muted-eyebrow">MONEY WITH INTENTION</div><h2>Your money plan</h2></div><span class="money-stamp">2027</span></div>
+              <div class="money-stats">
+                <div><span class="stat-label">SAVINGS GOAL</span><strong>₹5,00,000</strong><small>By December 2027</small></div>
+                <div><span class="stat-label">MONTHLY SIP</span><strong>₹1,500 <em>+₹500</em></strong><small>Increase your SIP each month</small></div>
+              </div>
+              <div class="savings-line"><span>Yearly savings pace</span><span>₹41,667 <small>/ month</small></span></div>
+              <div class="progress-track savings-track"><div></div></div>
+              <div class="money-note">Your monthly saving target to reach ₹5 lakh.</div>
+            </section>
+          </div>
+          <footer class="page-footer"><span>SMALL STEPS. BIG YEAR.</span><span>MADE FOR YOUR 2027 <b>✳</b></span></footer>
+        </section>
+
+        <section class="view" id="view-vision">
+          <div class="page-intro"><div class="eyebrow muted-eyebrow">THE LIFE YOU’RE BUILDING</div><h1>Your vision,<br /><span>in the making.</span></h1><p>Keep the big picture close. The details will follow.</p></div>
+          <div class="vision-grid">
+            <article class="vision-card vision-wide"><div class="vision-top"><span>01</span><span>CAREER · CYBERSECURITY</span></div><div class="vision-symbol">⌘</div><h2>Become a<br />SOC analyst.</h2><p>Learn the fundamentals. Build hands-on skills. Find your place in a security operations center.</p><div class="vision-bottom"><span>THE WORK YOU WANT TO DO</span><span>↗</span></div></article>
+            <article class="vision-card vision-trip"><div class="vision-top"><span>02</span><span>ADVENTURE · 12 TRIPS</span></div><div class="trip-count"><strong>12</strong><span>months<br />of exploring</span></div><h2>Your map.<br />Your rules.</h2><p>One trip every month. You decide where.</p><button class="mini-action" id="trip-button">Plan a trip <span>↗</span></button></article>
+            <article class="vision-card vision-bike"><div class="vision-top"><span>03</span><span>FREEDOM · ROYAL ENFIELD</span></div><div class="bike-line">R / E</div><h2>The Scram.<br />The open road.</h2><p>Make the bike yours. Make the journey count.</p></article>
+            <article class="vision-card vision-money"><div class="vision-top"><span>04</span><span>SECURITY · SAVINGS & SIP</span></div><div class="money-target"><span>₹</span><strong>5<span>L</span></strong></div><h2>Build your<br />safety net.</h2><p>₹5 lakh savings goal · ₹1,500 SIP to start · increase by ₹500 each month.</p></article>
+            <article class="vision-card vision-health"><div class="vision-top"><span>05</span><span>HEALTH · DAILY MOVEMENT</span></div><div class="health-mark">18<span>KM</span></div><h2>Stronger,<br />every day.</h2><p>Daily gym or running. Build strength and work toward your 18 km goal at a sustainable pace.</p></article>
+            <article class="vision-card vision-learn"><div class="vision-top"><span>06</span><span>CURIOSITY · KEEP LEARNING</span></div><div class="learn-mark">?</div><h2>Study<br />something new.</h2><p>Stay curious. Choose a subject and give yourself the space to grow.</p></article>
+            <article class="vision-card vision-garden"><div class="vision-top"><span>07</span><span>HOME · YOUR GARDEN</span></div><div class="garden-mark">✳</div><h2>Make room<br />to grow.</h2><p>Set up your garden. Let something new take root.</p></article>
+          </div>
+          <div class="vision-quote"><span>“</span><p>You don’t have to see the whole staircase.<br />Just take the first step.</p><small>YOUR 2027 REMINDER</small></div>
+        </section>
+
+        <section class="view" id="view-planner">
+          <div class="planner-header"><div class="page-intro"><div class="eyebrow muted-eyebrow">A PLAN THAT MOVES WITH YOU</div><h1>Make it<br /><span>happen.</span></h1><p>Break the year into moments you can act on.</p></div><button class="button button-dark" id="add-task-button">＋ Add a task</button></div>
+          <div class="planner-toolbar">
+            <div class="period-tabs" role="tablist"><button class="period-tab active" data-period="day">Day</button><button class="period-tab" data-period="week">Week</button><button class="period-tab" data-period="month">Month</button></div>
+            <div class="date-controls"><button class="icon-button" id="period-prev" aria-label="Previous period">←</button><strong id="period-title"></strong><button class="icon-button" id="period-next" aria-label="Next period">→</button><button class="today-button" id="period-today">Today</button></div>
+          </div>
+          <div class="planner-summary"><div><span class="stat-label">YOUR FOCUS</span><strong id="period-focus">0 tasks</strong></div><div><span class="stat-label">COMPLETED</span><strong id="period-completed">0%</strong></div><div class="summary-progress"><div class="progress-track"><div id="period-progress-bar"></div></div></div></div>
+          <div class="planner-layout"><section class="planner-main"><div id="planner-content"></div></section><aside class="planner-aside"><div class="aside-card"><div class="eyebrow muted-eyebrow">KEEP THE MOMENTUM</div><h3>Done is better<br />than perfect.</h3><p>Every task you finish is a vote for the person you want to become.</p><div class="aside-stars">✳ ✳ ✳</div></div><div class="aside-card aside-people"><div class="eyebrow muted-eyebrow">BETTER TOGETHER</div><h3>People in<br />your corner.</h3><div id="people-list"></div><button class="add-inline" id="manage-people">＋ Add a person</button></div></aside></div>
+        </section>
+
+        <section class="view" id="view-reports">
+          <div class="page-intro"><div class="eyebrow muted-eyebrow">NOTICE HOW FAR YOU’VE COME</div><h1>Your progress,<br /><span>made visible.</span></h1><p>Every effort counts. Here’s the story of your year so far.</p></div>
+          <div class="report-stats"><article><span class="stat-label">TASKS COMPLETED</span><strong id="report-done">0</strong><small>One step at a time.</small></article><article><span class="stat-label">COMPLETION RATE</span><strong id="report-rate">0%</strong><small>Progress, not perfection.</small></article><article><span class="stat-label">ACTIVE DAYS</span><strong id="report-active">0</strong><small>Days you showed up.</small></article><article><span class="stat-label">ACHIEVEMENTS</span><strong id="report-achievements">0</strong><small>Reasons to be proud.</small></article></div>
+          <div class="reports-layout"><section class="panel report-chart-panel"><div class="panel-heading"><div><div class="eyebrow muted-eyebrow">CONSISTENCY, OVER TIME</div><h2>Month by month</h2></div><span class="chart-year">2027</span></div><div class="chart" id="monthly-chart"></div></section><section class="panel achievements-panel"><div class="panel-heading"><div><div class="eyebrow muted-eyebrow">THE WINS THAT MATTER</div><h2>Achievements</h2></div><span class="trophy">✳</span></div><div id="achievement-list"></div></section></div>
+          <div class="report-note"><span>✳</span><p><strong>Remember:</strong> your worth isn’t measured by a checklist. This report is just a reminder of how much you’re showing up.</p></div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="task-dialog" class="modal">
+      <form method="dialog" id="task-form">
+        <div class="modal-top"><div><div class="eyebrow muted-eyebrow">MAKE A LITTLE PROGRESS</div><h2 id="task-modal-title">Add a task</h2></div><button class="modal-close" value="cancel" aria-label="Close">×</button></div>
+        <label class="form-field">Task name<input id="task-title" name="title" placeholder="What would you like to do?" required maxlength="100" /></label>
+        <div class="form-row"><label class="form-field">When<input id="task-date" name="date" type="date" min="2027-01-01" max="2027-12-31" required /></label><label class="form-field">Repeat<select id="task-repeat"><option value="once">Just once</option><option value="daily">Every day</option><option value="weekly">Every week</option><option value="monthly">Every month</option></select></label></div>
+        <div class="form-row"><label class="form-field">Category<select id="task-category"><option>Personal</option><option>Career</option><option>Travel</option><option>Money</option><option>Health</option><option>Learning</option><option>Home</option></select></label><label class="form-field">For / assigned to<input id="task-person" list="people-options" placeholder="Just me" maxlength="40" /><datalist id="people-options"></datalist></label></div>
+        <label class="form-field">Depends on <span class="optional">(optional)</span><select id="task-dependency"><option value="">No dependency</option></select><small class="field-hint">This task is waiting on the task you choose here.</small></label>
+        <label class="form-field">A little more detail <span class="optional">(optional)</span><textarea id="task-notes" rows="2" placeholder="Add a note or a next step…"></textarea></label>
+        <p class="form-error" id="form-error" role="alert"></p>
+        <div class="modal-actions"><button type="button" class="button button-outline" id="cancel-task">Cancel</button><button type="submit" class="button button-dark">Save task <span>↗</span></button></div>
+      </form>
+    </dialog>
+
+    <dialog id="simple-dialog" class="modal">
+      <form method="dialog" id="simple-form">
+        <div class="modal-top"><div><div class="eyebrow muted-eyebrow" id="simple-eyebrow">MAKE IT YOURS</div><h2 id="simple-title">A little detail</h2></div><button class="modal-close" value="cancel" aria-label="Close">×</button></div>
+        <p id="simple-description"></p><label class="form-field" id="simple-field-label">Name<input id="simple-input" maxlength="60" /></label>
+        <div class="modal-actions"><button type="button" class="button button-outline" id="cancel-simple">Cancel</button><button type="submit" class="button button-dark">Save <span>↗</span></button></div>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
